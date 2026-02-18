@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.exam-container {
+  width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+input, textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: gray;
+}
+
+.success-card {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f4f6f8;
+  border-radius: 10px;
+}
+
+.qa-block {
+  background: #f4f6fb;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  text-align: left;
+  border-left: 4px solid #4caf50;
+}
+
+.answer {
+  margin-top: 4px;
+  color: #333;
+}
+
+/* Base Answer Style */
+.answer {
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Answered → Green */
+.answered {
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+/* Not Answered → Red */
+.not-answered {
+  color: #c62828;
+  background: #ffebee;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.qa-block.done {
+  border-left: 4px solid #4caf50;
+}
+
+.qa-block.pending {
+  border-left: 4px solid #e53935;
+}
